@@ -1,0 +1,24 @@
+{
+  "dataset_sha256": "74bef434a34db25c7bf72e668ea4cd52afe5f2cf8e44367c55a82bfd91a5a34f",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "ridge_alpha": 0.01,
+  "coverage": 0.9,
+  "scale_constant": 10.0,
+  "regression_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "conformal_seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "official_test_RUL_labels_used": false
+}
