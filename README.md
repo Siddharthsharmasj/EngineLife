@@ -1,5 +1,7 @@
 # EngineLife
 
+[Live research website](https://enginelife-research.netlify.app/) · [Website source](website/) · [AI use record](website/AI-NOTES.md)
+
 **A probability-focused study of prediction intervals for simulated turbofan engine remaining useful life (RUL).**
 
 EngineLife asks whether adapting an uncertainty interval to the predicted remaining life of an engine can make that interval more informative without losing coverage in particular RUL ranges. It uses NASA's C-MAPSS FD002 run-to-failure simulation data, a degree-2 Ridge regression model implemented with NumPy, and split conformal prediction.
@@ -80,6 +82,7 @@ data/raw/       # locally supplied CMAPSSData.zip (ignored by Git)
 experiments/    # reproduced results, calibration records, partition IDs
 figures/        # PNG and PDF plots
 docs/           # final research report and experimental context
+website/        # interactive React/TypeScript research website
 ```
 
 ## References
@@ -87,3 +90,21 @@ docs/           # final research report and experimental context
 1. NASA, *PCoE Turbofan Engine Degradation Simulation*, 2008. https://doi.org/10.5281/zenodo.15346912
 2. A. N. Angelopoulos and S. Bates, *A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification*, 2021. https://arxiv.org/abs/2107.07511
 3. T. Gneiting and A. E. Raftery, *Strictly Proper Scoring Rules, Prediction, and Estimation*, JASA, 2007. https://doi.org/10.1198/016214506000001437
+
+## Interactive website
+
+The website visualizes saved experimental predictions, not live inference. From the repository root, run:
+
+```sh
+cd website
+npm ci
+npm run check
+node tools/verify-results.mjs
+npm run dev
+```
+
+For Netlify, set the base directory to `website`, build command to `npm run build`, and publish directory to `dist` (relative to the base). GitHub Pages is optional; the included workflow is manually triggered. See [website documentation](website/README.md).
+
+## Attribution and licensing
+
+See [sources](website/SOURCES.md) and [AI use record](website/AI-NOTES.md). No project license has been selected; no license is granted by this README. Raw NASA data is not redistributed.
