@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use EngineLife in your research, please cite it."
+title: "EngineLife: Uncertainty-Aware Turbofan Life Prediction"
+authors:
+  - family-names: "Sharma"
+    given-names: "Siddharth"
+type: software
+license: MIT
+repository-code: "https://github.com/Siddharthsharmasj/EngineLife"
+url: "https://enginelife-research.netlify.app/"
+keywords:
+  - conformal prediction
+  - uncertainty quantification
+  - predictive maintenance
+  - remaining useful life
+  - aerospace
+  - NASA C-MAPSS
+  - probability
